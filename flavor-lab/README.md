@@ -19,8 +19,10 @@ rarely used together, then have a panel of Claude personas vote.
    appears in any recipe. Fruit is limited to what's in season around Southern
    California.
 3. **`vote`** has Claude write each combo up as a pizza (what goes on before
-   vs. after the bake, for a Gozney Arc), then four personas score it in
-   parallel: party guest, pastry chef, sweet tooth, foodie. Output is a
+   vs. after the bake, for a Gozney Arc), then six personas score it in
+   parallel: party guest, pastry chef, sweet tooth, foodie, kid at heart,
+   Italian nonna. By default it runs through the Claude Code CLI
+   (`claude -p`, Sonnet), so it uses your Pro/Max subscription with no API key. Output is a
    Markdown + JSON leaderboard with average and spread (high spread =
    love-it-or-hate-it).
 
@@ -32,13 +34,15 @@ python -m flavorlab.build_db                      # one-time, ~1 min after downl
 python -m flavorlab.generate --season winter --json out/winter.json
 python -m flavorlab.generate --season summer --novelty-weight 0.9   # weirder
 python -m flavorlab.generate --partners blackberry                 # what pairs with X
-ant auth login        # or set ANTHROPIC_API_KEY
-python -m flavorlab.vote out/winter.json
+python -m flavorlab.vote out/winter.json                 # Sonnet via your Claude Code login
+python -m flavorlab.vote out/winter.json --model haiku   # cheaper/faster
+python -m flavorlab.vote out/winter.json --backend api   # Anthropic API key instead
 ```
 
 Knobs: `--novelty-weight` (0 = safest proven combos, 1 = most unusual),
-`--fruit` to force a fruit, `--max-accents 1` for simpler pizzas, and
-`--benchmark` in `vote` to describe your current best pizza.
+`--fruit` to force a fruit, `--max-accents 1` for simpler pizzas, and in
+`vote`: `--benchmark` (your current best pizza), `--concurrency`, and
+`--concepts` to vote on existing write-ups without re-running the chef step.
 
 ## Results so far
 
@@ -47,5 +51,11 @@ Knobs: `--novelty-weight` (0 = safest proven combos, 1 = most unusual),
   combos beat the classic pumpkin-apple-cinnamon control. Miso Orange Tahini
   split the panel hardest (9 and 8 from the foodie and chef, 1 and 2 from the
   others).
+
+- [`out/round2_panel.md`](out/round2_panel.md): 31 spring/summer/fall
+  combos, six Sonnet voters. Top: Salted Pretzel Berry Crunch (7.67), Lemon
+  Shortbread Raspberry (7.5), Toasted Coconut Banana Split (7.33), Peach
+  Balsamic Mascarpone (7.33). Blue cheese and savory-herb (sage, rosemary)
+  combos landed at the bottom.
 
 AI voters are a filter, not a verdict. The real test is a blind tasting.

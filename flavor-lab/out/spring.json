@@ -256,6 +256,90 @@
         "kiwi~mint": 0.145,
         "lime~mint": 0.176
       }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "blueberry",
+      "accents": [
+        "balsamic",
+        "lemon"
+      ],
+      "harmony": 0.126,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.0703,
+      "seen_together": 0,
+      "weakest_pair": "blueberry~balsamic",
+      "pair_scores": {
+        "mascarpone~blueberry": 0.093,
+        "mascarpone~balsamic": 0.271,
+        "mascarpone~lemon": 0.052,
+        "blueberry~balsamic": 0.108,
+        "blueberry~lemon": 0.215,
+        "balsamic~lemon": 0.018
+      }
+    },
+    {
+      "base": "cream cheese",
+      "fruit": "grapefruit",
+      "accents": [
+        "lime",
+        "mint"
+      ],
+      "harmony": 0.11,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.0614,
+      "seen_together": 0,
+      "weakest_pair": "grapefruit~lime",
+      "pair_scores": {
+        "cream cheese~grapefruit": -0.013,
+        "cream cheese~lime": 0.085,
+        "cream cheese~mint": 0.002,
+        "grapefruit~lime": 0.191,
+        "grapefruit~mint": 0.22,
+        "lime~mint": 0.176
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "rhubarb",
+      "accents": [
+        "balsamic"
+      ],
+      "harmony": 0.084,
+      "novelty": 1.0,
+      "evidence": 0.452,
+      "final": 0.0378,
+      "seen_together": 0,
+      "weakest_pair": "mascarpone~rhubarb",
+      "pair_scores": {
+        "mascarpone~rhubarb": 0.018,
+        "mascarpone~balsamic": 0.271,
+        "rhubarb~balsamic": -0.038
+      }
+    },
+    {
+      "base": "ricotta",
+      "fruit": "rhubarb",
+      "accents": [
+        "balsamic",
+        "honey"
+      ],
+      "harmony": 0.074,
+      "novelty": 1.0,
+      "evidence": 0.423,
+      "final": 0.0313,
+      "seen_together": 0,
+      "weakest_pair": "ricotta~balsamic",
+      "pair_scores": {
+        "ricotta~rhubarb": 0.032,
+        "ricotta~balsamic": 0.17,
+        "ricotta~honey": 0.124,
+        "rhubarb~balsamic": -0.038,
+        "rhubarb~honey": -0.006,
+        "balsamic~honey": 0.163
+      }
     }
   ]
 }

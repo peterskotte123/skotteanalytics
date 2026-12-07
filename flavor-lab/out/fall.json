@@ -256,6 +256,174 @@
         "ricotta~star anise": 0.068,
         "fig~star anise": 0.265
       }
+    },
+    {
+      "base": "blue cheese",
+      "fruit": "pomegranate",
+      "accents": [
+        "black pepper",
+        "rosemary"
+      ],
+      "harmony": 0.166,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.0924,
+      "seen_together": 0,
+      "weakest_pair": "blue cheese~black pepper",
+      "pair_scores": {
+        "blue cheese~pomegranate": 0.067,
+        "blue cheese~black pepper": 0.45,
+        "blue cheese~rosemary": 0.069,
+        "pomegranate~black pepper": 0.03,
+        "pomegranate~rosemary": 0.031,
+        "black pepper~rosemary": 0.348
+      }
+    },
+    {
+      "base": "white chocolate",
+      "fruit": "raspberry",
+      "accents": [
+        "lime",
+        "mint"
+      ],
+      "harmony": 0.108,
+      "novelty": 1.0,
+      "evidence": 0.841,
+      "final": 0.0905,
+      "seen_together": 0,
+      "weakest_pair": "white chocolate~lime",
+      "pair_scores": {
+        "white chocolate~raspberry": 0.134,
+        "white chocolate~lime": -0.011,
+        "white chocolate~mint": 0.14,
+        "raspberry~lime": 0.052,
+        "raspberry~mint": 0.155,
+        "lime~mint": 0.176
+      }
+    },
+    {
+      "base": "goat cheese",
+      "fruit": "grape",
+      "accents": [
+        "balsamic",
+        "mint"
+      ],
+      "harmony": 0.135,
+      "novelty": 1.0,
+      "evidence": 0.661,
+      "final": 0.0891,
+      "seen_together": 0,
+      "weakest_pair": "balsamic~mint",
+      "pair_scores": {
+        "goat cheese~grape": 0.076,
+        "goat cheese~balsamic": 0.204,
+        "goat cheese~mint": 0.06,
+        "grape~balsamic": 0.121,
+        "grape~mint": 0.123,
+        "balsamic~mint": 0.225
+      }
+    },
+    {
+      "base": "sweet potato",
+      "fruit": "apple",
+      "accents": [
+        "nutmeg",
+        "sage"
+      ],
+      "harmony": 0.118,
+      "novelty": 1.0,
+      "evidence": 0.707,
+      "final": 0.0836,
+      "seen_together": 0,
+      "weakest_pair": "sweet potato~apple",
+      "pair_scores": {
+        "sweet potato~apple": -0.04,
+        "sweet potato~nutmeg": 0.286,
+        "sweet potato~sage": 0.06,
+        "apple~nutmeg": 0.256,
+        "apple~sage": 0.09,
+        "nutmeg~sage": 0.057
+      }
+    },
+    {
+      "base": "coconut cream",
+      "fruit": "passion fruit",
+      "accents": [
+        "coconut",
+        "lime"
+      ],
+      "harmony": 0.157,
+      "novelty": 1.0,
+      "evidence": 0.521,
+      "final": 0.0817,
+      "seen_together": 0,
+      "weakest_pair": "coconut cream~passion fruit",
+      "pair_scores": {
+        "coconut cream~passion fruit": 0.083,
+        "coconut cream~coconut": 0.379,
+        "coconut cream~lime": 0.188,
+        "passion fruit~coconut": 0.037,
+        "passion fruit~lime": 0.168,
+        "coconut~lime": 0.086
+      }
+    },
+    {
+      "base": "condensed milk",
+      "fruit": "banana",
+      "accents": [
+        "graham cracker",
+        "lime"
+      ],
+      "harmony": 0.115,
+      "novelty": 0.5,
+      "evidence": 1.0,
+      "final": 0.0808,
+      "seen_together": 1,
+      "weakest_pair": "banana~lime",
+      "pair_scores": {
+        "condensed milk~banana": -0.045,
+        "condensed milk~graham cracker": 0.297,
+        "condensed milk~lime": 0.237,
+        "banana~graham cracker": -0.001,
+        "banana~lime": 0.01,
+        "graham cracker~lime": 0.195
+      }
+    },
+    {
+      "base": "coconut cream",
+      "fruit": "banana",
+      "accents": [
+        "coconut"
+      ],
+      "harmony": 0.18,
+      "novelty": 0.009,
+      "evidence": 1.0,
+      "final": 0.0728,
+      "seen_together": 113,
+      "weakest_pair": "coconut cream~banana",
+      "pair_scores": {
+        "coconut cream~banana": 0.112,
+        "coconut cream~coconut": 0.379,
+        "banana~coconut": 0.048
+      }
+    },
+    {
+      "base": "lemon curd",
+      "fruit": "raspberry",
+      "accents": [
+        "shortbread"
+      ],
+      "harmony": 0.205,
+      "novelty": 1.0,
+      "evidence": 0.349,
+      "final": 0.0718,
+      "seen_together": 0,
+      "weakest_pair": "lemon curd~shortbread",
+      "pair_scores": {
+        "lemon curd~raspberry": 0.206,
+        "lemon curd~shortbread": 0.268,
+        "raspberry~shortbread": 0.142
+      }
     }
   ]
 }

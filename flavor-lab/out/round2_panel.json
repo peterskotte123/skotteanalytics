@@ -1,0 +1,1087 @@
+[
+  {
+    "id": 1,
+    "name": "Salted Pretzel Berry Crunch",
+    "before_bake": "dough brushed with brown butter and dusted with sugar, then scattered with coarsely crushed pretzel pieces tossed in butter and flaky salt",
+    "after_bake": "spread blobs of gently melted white chocolate over the hot crust, top with sliced fresh strawberries and a few extra pretzel shards",
+    "pitch": "",
+    "avg": 7.67,
+    "spread": 2.29,
+    "votes": {
+      "party guest": {
+        "score": 9,
+        "reason": "Pretzel, white chocolate, strawberries: sweet-salty crunch, very grabbable."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Salt, fat, crunch, sweet; white chocolate heavy, pretzels may soften, but balanced."
+      },
+      "sweet tooth": {
+        "score": 9,
+        "reason": "Pretzel, brown butter, white chocolate, strawberries: salty-sweet comfort, very craveable."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Salty-sweet crunch, white chocolate, strawberries; crave-worthy and fun."
+      },
+      "kid at heart": {
+        "score": 10,
+        "reason": "Pretzel, white chocolate, strawberries, salty-sweet candy bar vibes. Total winner."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Pretzel, white chocolate, strawberries: overloaded gimmick, cloying."
+      }
+    }
+  },
+  {
+    "id": 25,
+    "name": "Lemon Shortbread Raspberry",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and a crumble of shortbread tossed in melted butter",
+    "after_bake": "spoonfuls of chilled lemon curd, fresh raspberries and a little extra shortbread crumble",
+    "pitch": "",
+    "avg": 7.5,
+    "spread": 1.26,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Lemon curd, raspberries, shortbread: sweet, buttery and crowd-friendly."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Curd, raspberry, shortbread: great acid, fat, crunch; very executable."
+      },
+      "sweet tooth": {
+        "score": 8,
+        "reason": "Buttery shortbread, lemon curd, and raspberries are classic and craveable."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Lemon curd, raspberry, shortbread is tasty but familiar."
+      },
+      "kid at heart": {
+        "score": 9,
+        "reason": "Shortbread, lemon curd, and raspberries are cookie-like and bright."
+      },
+      "Italian nonna": {
+        "score": 5,
+        "reason": "Lemon curd and shortbread are pleasant, but it's more tart than pizza."
+      }
+    }
+  },
+  {
+    "id": 4,
+    "name": "Toasted Coconut Banana Split",
+    "before_bake": "dough brushed with butter and sprinkled with brown sugar and a handful of shredded coconut for a toasted rim",
+    "after_bake": "spoonfuls of chilled whipped coconut cream, sliced fresh banana, toasted coconut flakes and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 7.33,
+    "spread": 1.25,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Banana split vibes with coconut; familiar and tasty."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Good texture and salt; banana and coconut cream is cloying but pleasant."
+      },
+      "sweet tooth": {
+        "score": 8,
+        "reason": "Banana split vibes, toasted coconut, brown sugar; familiar and craveable."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Banana split riff with toasted coconut; tasty, close to benchmark."
+      },
+      "kid at heart": {
+        "score": 9,
+        "reason": "Banana split vibes, coconut, brown sugar; very fun."
+      },
+      "Italian nonna": {
+        "score": 5,
+        "reason": "Banana split gimmick, but simple components; coconut cream not Italian."
+      }
+    }
+  },
+  {
+    "id": 15,
+    "name": "Peach Balsamic Mascarpone",
+    "before_bake": "dough brushed with butter and brown sugar and topped with thick peach slices tossed in a little sugar so they caramelize on the crust",
+    "after_bake": "vanilla mascarpone dollops and a drizzle of balsamic reduced to a syrup",
+    "pitch": "",
+    "avg": 7.33,
+    "spread": 1.37,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Caramelized peaches with cream are classic and delicious."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Caramelized peach, mascarpone, balsamic; classic and reliable."
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "Caramelized peaches with brown sugar and cream are good; balsamic is meh."
+      },
+      "foodie": {
+        "score": 9,
+        "reason": "Caramelized peaches, mascarpone, balsamic: beautifully delicious, surpasses benchmark."
+      },
+      "kid at heart": {
+        "score": 5,
+        "reason": "Caramelized peaches and cream are good; balsamic is odd."
+      },
+      "Italian nonna": {
+        "score": 8,
+        "reason": "Caramelized peaches with mascarpone: honest, seasonal, simple."
+      }
+    }
+  },
+  {
+    "id": 13,
+    "name": "Pi\u00f1a Coconut Cloud",
+    "before_bake": "dough brushed with butter, dusted with brown sugar and shredded coconut that toasts on the crust",
+    "after_bake": "chilled whipped coconut cream, thin slices of fresh pineapple seared in a hot pan with brown sugar, and toasted coconut flakes",
+    "pitch": "",
+    "avg": 7.17,
+    "spread": 1.21,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Caramelized pineapple and toasted coconut is easy to love."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Seared pineapple caramelizes nicely; coconut texture layers; well executed."
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "Seared caramelized pineapple and coconut are tasty, a bit tropical."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Seared caramelized pineapple and coconut cream is delicious and tropical."
+      },
+      "kid at heart": {
+        "score": 8,
+        "reason": "Caramelized pineapple, toasted coconut, and cream are sweet and fun."
+      },
+      "Italian nonna": {
+        "score": 5,
+        "reason": "Seared pineapple is nice, but coconut layered twice is tropical gimmick."
+      }
+    }
+  },
+  {
+    "id": 17,
+    "name": "Apricot Marzipan Toasted Coconut",
+    "before_bake": "dough brushed with butter and topped with small pinches of almond paste, halved apricots set cut side up and sprinkled with sugar, with sliced almonds scattered on top",
+    "after_bake": "toasted coconut flakes and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 6.83,
+    "spread": 0.9,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Apricot almond coconut is tasty, but a bit dry and unfamiliar."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Marzipan, apricot, almond harmonious; no cream element, slightly dry."
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "Marzipan, almonds, and apricot are cozy, though it lacks a creamy topper."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Apricot with marzipan and almond is a classic, delicious combination."
+      },
+      "kid at heart": {
+        "score": 6,
+        "reason": "Marzipan, toasted coconut and apricot are sweet; apricot is a bit grown-up."
+      },
+      "Italian nonna": {
+        "score": 8,
+        "reason": "Apricot and almond paste is classic pairing; coconut slightly extra."
+      }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Strawberry Balsamic Cloud",
+    "before_bake": "dough brushed with melted butter and sprinkled with a little sugar for a crisp golden crust",
+    "after_bake": "dollops of mascarpone whipped with vanilla, macerated sliced strawberries, a drizzle of balsamic reduced to a syrup and torn fresh mint",
+    "pitch": "",
+    "avg": 6.67,
+    "spread": 1.6,
+    "votes": {
+      "party guest": {
+        "score": 7,
+        "reason": "Strawberries and cream are great; balsamic and mint slightly fancy."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Classic balance: acid, cream, crisp crust, balsamic; very executable."
+      },
+      "sweet tooth": {
+        "score": 5,
+        "reason": "Nice cream and strawberries, but balsamic and mint feel fussy."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Classic strawberry-balsamic-mascarpone is elegant and delicious, slightly familiar."
+      },
+      "kid at heart": {
+        "score": 4,
+        "reason": "Balsamic and mint feel weird; strawberries and cream part is fine."
+      },
+      "Italian nonna": {
+        "score": 8,
+        "reason": "Strawberries, mascarpone, balsamic: classic Italian pairing, honest and balanced."
+      }
+    }
+  },
+  {
+    "id": 11,
+    "name": "Mango Macadamia Colada",
+    "before_bake": "dough brushed with butter and sprinkled with brown sugar and coarsely chopped macadamias that toast on the crust",
+    "after_bake": "whipped coconut cream spiked with rum, diced ripe mango and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 6.67,
+    "spread": 1.8,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Mango, coconut, macadamia: tropical and sweet; crowd-pleasing."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Toasted nuts, rum cream, mango; rich, tropical, balanced with salt."
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "Macadamia and brown sugar appeal; rum and mango are less classic."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Pi\u00f1a colada-mango with toasted macadamia is lush and fun."
+      },
+      "kid at heart": {
+        "score": 7,
+        "reason": "Mango, coconut, and toasty nuts are fun; rum is meh."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Colada theme; macadamia, rum, coconut, mango: tropical overload."
+      }
+    }
+  },
+  {
+    "id": 18,
+    "name": "Raspberry White Chocolate Lime",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and lime zest",
+    "after_bake": "blobs of gently melted white chocolate spread over the hot crust, fresh raspberries, torn mint and a squeeze of lime",
+    "pitch": "",
+    "avg": 6.67,
+    "spread": 1.8,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Raspberry and white chocolate is sweet and appealing; lime is fine."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Raspberry acid cuts white chocolate; lime lifts; easy and balanced."
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "White chocolate and raspberries are good; lime and mint distract."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Raspberry white chocolate lime is bright and appealing, a bit sweet."
+      },
+      "kid at heart": {
+        "score": 8,
+        "reason": "White chocolate and raspberries are great; lime and mint are minor."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "White chocolate, lime, mint, raspberry: too sweet and cluttered."
+      }
+    }
+  },
+  {
+    "id": 22,
+    "name": "Blueberry Cheesecake Graham",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and a crumble of graham cracker mixed with melted butter",
+    "after_bake": "cream cheese whipped with sugar and lime zest, fresh blueberries and a squeeze of lime",
+    "pitch": "",
+    "avg": 6.5,
+    "spread": 1.89,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Blueberry cheesecake with graham crust is a familiar favorite."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Cheesecake with graham crunch works; familiar, well balanced with lime."
+      },
+      "sweet tooth": {
+        "score": 8,
+        "reason": "Blueberry cheesecake with graham crumble is classic comfort; lime is a minor quibble."
+      },
+      "foodie": {
+        "score": 5,
+        "reason": "Cheesecake graham blueberry is pleasant but very familiar."
+      },
+      "kid at heart": {
+        "score": 8,
+        "reason": "Cheesecake with graham crust and blueberries is a cookie-like hit."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Graham cracker and cheesecake are American gimmick, lime odd."
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "Rhubarb Ricotta Honey",
+    "before_bake": "dough brushed with butter and sugar, topped with rhubarb slices tossed in sugar and balsamic that roast on the crust",
+    "after_bake": "spoonfuls of ricotta whipped with vanilla, a generous honey drizzle and a few drops of reduced balsamic",
+    "pitch": "",
+    "avg": 6.33,
+    "spread": 1.8,
+    "votes": {
+      "party guest": {
+        "score": 5,
+        "reason": "Honey and ricotta are nice, but rhubarb is divisive."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Good pairing, but ricotta and honey less rich; balsamic doubled."
+      },
+      "sweet tooth": {
+        "score": 5,
+        "reason": "Honey and ricotta are nice, but tart rhubarb and balsamic hold it back."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Rhubarb, ricotta, honey: balanced and delicious."
+      },
+      "kid at heart": {
+        "score": 4,
+        "reason": "Honey and sweet ricotta help, but rhubarb and balsamic are weird."
+      },
+      "Italian nonna": {
+        "score": 9,
+        "reason": "Ricotta, honey, roasted rhubarb: very Italian, simple, balanced."
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "Blueberry Lemon Mascarpone",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and lemon zest",
+    "after_bake": "lemon zest folded through whipped mascarpone, fresh blueberries, and a drizzle of balsamic reduced to a syrup with a squeeze of lemon",
+    "pitch": "",
+    "avg": 6,
+    "spread": 1.29,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Lemon blueberry mascarpone is pleasant; balsamic adds mild fanciness."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Excellent acid and fat balance; lemon, blueberry, mascarpone work well."
+      },
+      "sweet tooth": {
+        "score": 5,
+        "reason": "Lemon blueberry mascarpone is pleasant, balsamic adds unwanted fuss."
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Pleasant lemon-blueberry-mascarpone, a bit expected."
+      },
+      "kid at heart": {
+        "score": 4,
+        "reason": "Lemon zest and balsamic on blueberries feel sour and weird."
+      },
+      "Italian nonna": {
+        "score": 7,
+        "reason": "Lemon, mascarpone, blueberries: fresh and balanced; balsamic slightly extra."
+      }
+    }
+  },
+  {
+    "id": 9,
+    "name": "Roasted Rhubarb Balsamic Mascarpone",
+    "before_bake": "dough brushed with butter and sugar, topped with thin rhubarb batons tossed in sugar and a splash of balsamic so they roast on the crust",
+    "after_bake": "whipped vanilla mascarpone dolloped on top with a drizzle of balsamic reduced to a syrup",
+    "pitch": "",
+    "avg": 6,
+    "spread": 2.08,
+    "votes": {
+      "party guest": {
+        "score": 5,
+        "reason": "Rhubarb is tart and unfamiliar to many; mascarpone helps."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Rhubarb tartness with sweet mascarpone is great; roasts well on crust."
+      },
+      "sweet tooth": {
+        "score": 4,
+        "reason": "Rhubarb and balsamic are tart and unusual; mascarpone helps a bit."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Roasted tart rhubarb with creamy mascarpone and balsamic is excellent."
+      },
+      "kid at heart": {
+        "score": 3,
+        "reason": "Tart rhubarb and balsamic; not kid-friendly."
+      },
+      "Italian nonna": {
+        "score": 8,
+        "reason": "Roasted rhubarb with mascarpone and balsamic: well made, restrained."
+      }
+    }
+  },
+  {
+    "id": 23,
+    "name": "Passion Fruit Coconut Lime",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and shredded coconut that toasts on the crust",
+    "after_bake": "whipped coconut cream, fresh passion fruit pulp, lime zest and a squeeze of lime",
+    "pitch": "",
+    "avg": 5.83,
+    "spread": 1.34,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Passion fruit and coconut is tasty but tart and less familiar."
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Passion fruit acidity with coconut cream is vivid and balanced."
+      },
+      "sweet tooth": {
+        "score": 5,
+        "reason": "Coconut is great, but passion fruit and lime are tart."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Passion fruit-coconut-lime is vivid and tropical; tart-forward."
+      },
+      "kid at heart": {
+        "score": 5,
+        "reason": "Coconut is fun but tart passion fruit and lime are sour."
+      },
+      "Italian nonna": {
+        "score": 4,
+        "reason": "Passion fruit and coconut lime: bright but a tropical pile-on."
+      }
+    }
+  },
+  {
+    "id": 3,
+    "name": "Blueberry Almond Butter Crunch",
+    "before_bake": "dough brushed with butter and a thin swirl of almond butter, with a pinch of flaky sea salt on the crust",
+    "after_bake": "fresh blueberries lightly warmed in maple syrup spooned over the top, finished with more maple and a pinch of sea salt",
+    "pitch": "",
+    "avg": 5.67,
+    "spread": 0.75,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Blueberries and maple are nice, but almond butter feels plain."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Nice salt and crunch, but almond butter may burn; blueberries lack acid."
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "Almond butter, maple, blueberries are cozy; lacks richness or a creamy element."
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Nice nutty-maple-blueberry, but safe and a bit plain."
+      },
+      "kid at heart": {
+        "score": 6,
+        "reason": "Maple blueberries and almond butter are tasty, but a bit plain."
+      },
+      "Italian nonna": {
+        "score": 4,
+        "reason": "Almond butter plus maple on pizza feels American, muddled."
+      }
+    }
+  },
+  {
+    "id": 29,
+    "name": "Star Anise Fig Ricotta",
+    "before_bake": "dough brushed with butter and sugar, then topped with fresh figs halved and tossed with ground star anise and a little brown sugar",
+    "after_bake": "ricotta whipped with vanilla and a touch of sugar, with a drizzle of honey",
+    "pitch": "",
+    "avg": 5.67,
+    "spread": 2.05,
+    "votes": {
+      "party guest": {
+        "score": 4,
+        "reason": "Star anise and figs are too foodie for most guests."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Star anise fig is elegant; ricotta and honey soften; good."
+      },
+      "sweet tooth": {
+        "score": 4,
+        "reason": "Star anise is unusual; ricotta and honey are fine."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Roasted fig, star anise, ricotta, honey: aromatic and memorable."
+      },
+      "kid at heart": {
+        "score": 3,
+        "reason": "Star anise tastes like licorice; weird."
+      },
+      "Italian nonna": {
+        "score": 8,
+        "reason": "Figs, ricotta, honey, a hint of star anise: elegant and well-judged."
+      }
+    }
+  },
+  {
+    "id": 16,
+    "name": "Black Pepper Fig Mascarpone",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and freshly cracked black pepper",
+    "after_bake": "whipped mascarpone, quartered fresh figs and a drizzle of balsamic reduced to a syrup",
+    "pitch": "",
+    "avg": 5.33,
+    "spread": 1.8,
+    "votes": {
+      "party guest": {
+        "score": 5,
+        "reason": "Figs and pepper feel foodie; mascarpone saves it a bit."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Fig and pepper nice; raw figs less concentrated, but balanced."
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Black pepper on dessert and figs with balsamic are off-putting."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Fig, pepper, mascarpone is elegant; fig stays raw."
+      },
+      "kid at heart": {
+        "score": 3,
+        "reason": "Pepper and balsamic with figs sound weird."
+      },
+      "Italian nonna": {
+        "score": 7,
+        "reason": "Figs and mascarpone are lovely; pepper in the crust is a bit fussy."
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "Key Lime Kiwi Mint",
+    "before_bake": "dough brushed with butter and finished with a pinch of sugar and flaky salt",
+    "after_bake": "a thin spread of condensed milk whisked with lime juice and zest, sliced fresh kiwi and torn mint leaves",
+    "pitch": "",
+    "avg": 5.17,
+    "spread": 1.07,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Key lime is familiar, but kiwi and mint are a bit tart."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Tart and refreshing, but condensed milk thin and kiwi weeps."
+      },
+      "sweet tooth": {
+        "score": 5,
+        "reason": "Key lime pie flavors are fine, but kiwi and mint feel odd."
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Fresh and zippy, but kiwi on pizza is thin and tart."
+      },
+      "kid at heart": {
+        "score": 5,
+        "reason": "Condensed milk and lime like pie, but kiwi and mint are odd."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Condensed milk and kiwi on pizza: gimmicky, not honest."
+      }
+    }
+  },
+  {
+    "id": 27,
+    "name": "Gingersnap Pumpkin Cranberry",
+    "before_bake": "dough spread with pumpkin puree cooked down with brown sugar, butter and grated fresh ginger, dotted with cranberries tossed in sugar and a crumble of gingersnap",
+    "after_bake": "extra crushed gingersnap and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 5.17,
+    "spread": 1.07,
+    "votes": {
+      "party guest": {
+        "score": 5,
+        "reason": "Pumpkin pie flavors are familiar, but a seasonal mismatch for a SoCal backyard party."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Spiced pumpkin and gingersnap coherent, but dense and no cool contrast."
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "Gingersnap and pumpkin are cozy; cranberry tartness and no cream."
+      },
+      "foodie": {
+        "score": 5,
+        "reason": "Gingersnap pumpkin is cozy but heavy; tart cranberry fights."
+      },
+      "kid at heart": {
+        "score": 6,
+        "reason": "Gingersnap and pumpkin pie flavor are fun; fresh ginger and cranberry a bit sharp."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Pumpkin, ginger, cranberry, gingersnap: spice pile, a pie not a pizza."
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "Mango Lassi Lime",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and a pinch of salt",
+    "after_bake": "a thin spread of condensed milk with lime juice and zest, diced ripe mango and torn mint",
+    "pitch": "",
+    "avg": 5,
+    "spread": 1.15,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Mango and condensed milk is sweet and tasty; lime and mint are fine."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Pleasant but one-note sweet, condensed milk spread lacks richness depth."
+      },
+      "sweet tooth": {
+        "score": 4,
+        "reason": "Mango lime with mint is fresh, not comforting."
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Mango-lime-mint is fresh but lacks richness and depth."
+      },
+      "kid at heart": {
+        "score": 5,
+        "reason": "Mango and condensed milk good; lime and mint dull the fun."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Condensed milk mango lime is a gimmick; nothing cooked."
+      }
+    }
+  },
+  {
+    "id": 19,
+    "name": "Goat Cheese Grape Balsamic",
+    "before_bake": "dough brushed with butter and sugar and topped with halved red grapes that blister and burst on the crust",
+    "after_bake": "whipped goat cheese dolloped on top with reduced balsamic syrup and torn mint",
+    "pitch": "",
+    "avg": 4.83,
+    "spread": 1.95,
+    "votes": {
+      "party guest": {
+        "score": 4,
+        "reason": "Goat cheese and grapes feel savory and fancy."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Blistered grapes with tangy goat cheese; sophisticated, grapes may release water."
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Goat cheese and grapes with balsamic is too savory."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Blistered grapes with goat cheese are interesting and tasty."
+      },
+      "kid at heart": {
+        "score": 2,
+        "reason": "Goat cheese and balsamic grapes; tangy and weird."
+      },
+      "Italian nonna": {
+        "score": 6,
+        "reason": "Roasted grapes and goat cheese are rustic, but goat cheese is tangy for dessert."
+      }
+    }
+  },
+  {
+    "id": 20,
+    "name": "Black Sesame Plum Tahini",
+    "before_bake": "dough brushed with butter and sprinkled with brown sugar, topped with thin plum slices and a scattering of toasted sesame seeds",
+    "after_bake": "a drizzle of tahini loosened with a little warm water and sugar, plus a pinch of flaky salt and more sesame seeds",
+    "pitch": "",
+    "avg": 4.5,
+    "spread": 1.89,
+    "votes": {
+      "party guest": {
+        "score": 3,
+        "reason": "Tahini and black sesame with plum is too unusual."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Plum and tahini interesting; bitter sesame, may overshadow, no cream."
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Tahini, sesame, and plum are too unusual for me."
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Plum, tahini, sesame: unexpected and genuinely delicious, memorable."
+      },
+      "kid at heart": {
+        "score": 3,
+        "reason": "Tahini and sesame are earthy and bitter-ish."
+      },
+      "Italian nonna": {
+        "score": 4,
+        "reason": "Sesame, tahini, plum: not Italian, many competing flavors."
+      }
+    }
+  },
+  {
+    "id": 24,
+    "name": "Sweet Potato Maple Peach",
+    "before_bake": "dough spread with roasted sweet potato mashed with butter, maple syrup and freshly grated nutmeg, topped with thick peach slices",
+    "after_bake": "a final drizzle of maple and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 4.5,
+    "spread": 0.76,
+    "votes": {
+      "party guest": {
+        "score": 5,
+        "reason": "Sweet potato with peach is odd, but sweet and maple-y."
+      },
+      "pastry chef": {
+        "score": 4,
+        "reason": "Sweet potato base under peaches will be heavy, wet, dense."
+      },
+      "sweet tooth": {
+        "score": 4,
+        "reason": "Sweet potato base is odd, though maple and nutmeg help."
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Sweet potato base with peach is cozy but heavy and odd."
+      },
+      "kid at heart": {
+        "score": 4,
+        "reason": "Sweet potato base is odd, though maple and peach help."
+      },
+      "Italian nonna": {
+        "score": 4,
+        "reason": "Sweet potato base under peaches is heavy and confused."
+      }
+    }
+  },
+  {
+    "id": 28,
+    "name": "Pomegranate Tahini Sesame",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and toasted sesame seeds",
+    "after_bake": "a drizzle of sweetened tahini, fresh pomegranate seeds and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 4.5,
+    "spread": 1.5,
+    "votes": {
+      "party guest": {
+        "score": 3,
+        "reason": "Tahini and sesame with pomegranate is too adventurous."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Tahini and pomegranate tasty, but lacks fat richness and cohesion."
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Tahini and pomegranate with sesame is not comfort dessert."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Tahini and pomegranate are bold; nice contrast, lighter richness."
+      },
+      "kid at heart": {
+        "score": 4,
+        "reason": "Sweet tahini and sesame are okay; pomegranate and tahini are unfamiliar."
+      },
+      "Italian nonna": {
+        "score": 4,
+        "reason": "Tahini and pomegranate are fine, but not an Italian dessert."
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "Pink Grapefruit Rum Cream",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and fine lime zest",
+    "after_bake": "whipped coconut cream with a splash of rum, segmented pink grapefruit supremes, a squeeze of lime and extra lime zest",
+    "pitch": "",
+    "avg": 4.33,
+    "spread": 1.97,
+    "votes": {
+      "party guest": {
+        "score": 4,
+        "reason": "Grapefruit is bitter; rum and lime make it a niche taste."
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Bright acid with rum cream; grapefruit bitterness risky but refreshing."
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Grapefruit and rum cream is too sharp and boozy for comfort."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Bright tropical grapefruit-rum; memorable, though bitterness could wobble."
+      },
+      "kid at heart": {
+        "score": 2,
+        "reason": "Grapefruit, rum, and lime zest are bitter and grown-up."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Grapefruit, rum, lime, coconut: too many ideas, bitter and fussy."
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "Grapefruit Cheesecake Mint",
+    "before_bake": "dough brushed with butter and sprinkled with sugar and a little salt",
+    "after_bake": "cream cheese whipped with sugar and lime zest, grapefruit segments, a squeeze of lime and torn mint",
+    "pitch": "",
+    "avg": 4.33,
+    "spread": 0.94,
+    "votes": {
+      "party guest": {
+        "score": 4,
+        "reason": "Grapefruit cheesecake is an odd, bitter combo."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Cheesecake cream fine, but grapefruit with cream cheese is sharp, less cohesive."
+      },
+      "sweet tooth": {
+        "score": 4,
+        "reason": "Cheesecake idea is good, but grapefruit and mint are not cozy."
+      },
+      "foodie": {
+        "score": 5,
+        "reason": "Grapefruit with cream cheese is okay but unfocused."
+      },
+      "kid at heart": {
+        "score": 3,
+        "reason": "Grapefruit and mint on cheesecake; bitter and herby."
+      },
+      "Italian nonna": {
+        "score": 4,
+        "reason": "Cream cheese with grapefruit is odd; lime plus mint adds clutter."
+      }
+    }
+  },
+  {
+    "id": 14,
+    "name": "Fig Blue Cheese Sage",
+    "before_bake": "dough brushed with butter and dotted with crumbled blue cheese, then scattered with freshly cracked black pepper",
+    "after_bake": "halved fresh figs, crisp sage leaves fried in butter and a light drizzle of honey",
+    "pitch": "",
+    "avg": 4.17,
+    "spread": 2.61,
+    "votes": {
+      "party guest": {
+        "score": 3,
+        "reason": "Blue cheese on dessert pizza is a hard no for most."
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Blue cheese baked is savory; interesting, but sweetness thin for dessert."
+      },
+      "sweet tooth": {
+        "score": 1,
+        "reason": "Blue cheese, pepper and sage on dessert is a firm no."
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Adventurous fig-blue-sage; could be superb, risky pairing."
+      },
+      "kid at heart": {
+        "score": 1,
+        "reason": "Blue cheese, sage, and pepper on dessert is gross."
+      },
+      "Italian nonna": {
+        "score": 7,
+        "reason": "Figs, gorgonzola, honey, pepper: Italian instincts, though sage-fried is busy."
+      }
+    }
+  },
+  {
+    "id": 31,
+    "name": "Sweet Potato Apple Sage",
+    "before_bake": "dough spread with roasted sweet potato mashed with butter, brown sugar and freshly grated nutmeg, topped with very thin apple slices",
+    "after_bake": "crisp sage leaves fried in butter, a drizzle of maple and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 3.83,
+    "spread": 0.69,
+    "votes": {
+      "party guest": {
+        "score": 4,
+        "reason": "Sweet potato, apple and sage is a fall side dish, not dessert."
+      },
+      "pastry chef": {
+        "score": 4,
+        "reason": "Raw-ish sweet potato base and thin apple; heavy, sage fried, unfocused dessert."
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Sweet potato with sage on dessert is too savory for me."
+      },
+      "foodie": {
+        "score": 5,
+        "reason": "Sweet potato, apple, sage is autumnal but muddled as dessert."
+      },
+      "kid at heart": {
+        "score": 3,
+        "reason": "Sage and sweet potato make it savory and weird."
+      },
+      "Italian nonna": {
+        "score": 4,
+        "reason": "Sweet potato, apple, sage, maple: heavy and overworked."
+      }
+    }
+  },
+  {
+    "id": 21,
+    "name": "Apricot Blue Cheese Pepper",
+    "before_bake": "dough brushed with butter and topped with halved apricots sprinkled with brown sugar and crumbled blue cheese, finished with freshly cracked black pepper",
+    "after_bake": "a drizzle of balsamic reduced to a syrup",
+    "pitch": "",
+    "avg": 3.5,
+    "spread": 1.98,
+    "votes": {
+      "party guest": {
+        "score": 3,
+        "reason": "Apricot with blue cheese and pepper isn't dessert to most."
+      },
+      "pastry chef": {
+        "score": 5,
+        "reason": "Baked blue cheese with apricot and balsamic gets muddled, salty heavy."
+      },
+      "sweet tooth": {
+        "score": 1,
+        "reason": "Blue cheese and pepper on apricot dessert is unappealing."
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Apricot-blue cheese baked in risks muddled sharpness."
+      },
+      "kid at heart": {
+        "score": 1,
+        "reason": "Blue cheese, pepper, and balsamic is a hard no."
+      },
+      "Italian nonna": {
+        "score": 5,
+        "reason": "Apricot with blue cheese works, but pepper and balsamic crowd it."
+      }
+    }
+  },
+  {
+    "id": 26,
+    "name": "Pumpkin Cranberry Sage",
+    "before_bake": "dough spread with pumpkin puree cooked down with brown sugar, butter and freshly grated nutmeg, dotted with fresh cranberries tossed in sugar",
+    "after_bake": "crisp sage leaves fried in butter and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 3.33,
+    "spread": 0.75,
+    "votes": {
+      "party guest": {
+        "score": 4,
+        "reason": "Pumpkin with sage is more savory, and cranberries are tart."
+      },
+      "pastry chef": {
+        "score": 4,
+        "reason": "Pumpkin with fried sage is savory-leaning; cranberries tart but base heavy."
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Fried sage on pumpkin pizza is too savory."
+      },
+      "foodie": {
+        "score": 4,
+        "reason": "Pumpkin and sage-cranberry reads savory-confused as dessert."
+      },
+      "kid at heart": {
+        "score": 2,
+        "reason": "Fried sage and pumpkin savory; herby."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Pumpkin, cranberry, sage, salt: savory-sweet confusion, overloaded."
+      }
+    }
+  },
+  {
+    "id": 30,
+    "name": "Pomegranate Rosemary Blue Cheese",
+    "before_bake": "dough brushed with butter and topped with crumbled blue cheese, finely chopped rosemary and freshly cracked black pepper",
+    "after_bake": "fresh pomegranate seeds, a drizzle of honey and a pinch of flaky salt",
+    "pitch": "",
+    "avg": 2.5,
+    "spread": 1.26,
+    "votes": {
+      "party guest": {
+        "score": 2,
+        "reason": "Blue cheese, rosemary and pepper on dessert pizza is off-putting."
+      },
+      "pastry chef": {
+        "score": 4,
+        "reason": "Baked blue cheese, rosemary and pepper is savory; dessert identity unclear."
+      },
+      "sweet tooth": {
+        "score": 1,
+        "reason": "Blue cheese, rosemary, and pepper dessert is a hard pass."
+      },
+      "foodie": {
+        "score": 4,
+        "reason": "Blue cheese, rosemary, no sweet base; more savory than dessert."
+      },
+      "kid at heart": {
+        "score": 1,
+        "reason": "Rosemary, blue cheese, and pepper; awful for this palate."
+      },
+      "Italian nonna": {
+        "score": 3,
+        "reason": "Blue cheese, rosemary, pepper, pomegranate: reads savory, too many ideas."
+      }
+    }
+  }
+]
