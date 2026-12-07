@@ -1,0 +1,257 @@
+{
+  "season": "summer",
+  "candidates": [
+    {
+      "base": "coconut cream",
+      "fruit": "mango",
+      "accents": [
+        "macadamia",
+        "rum"
+      ],
+      "harmony": 0.194,
+      "novelty": 1.0,
+      "evidence": 0.707,
+      "final": 0.1369,
+      "seen_together": 0,
+      "weakest_pair": "coconut cream~macadamia",
+      "pair_scores": {
+        "coconut cream~mango": 0.316,
+        "coconut cream~macadamia": 0.15,
+        "coconut cream~rum": 0.164,
+        "mango~macadamia": 0.246,
+        "mango~rum": 0.173,
+        "macadamia~rum": 0.112
+      }
+    },
+    {
+      "base": "condensed milk",
+      "fruit": "mango",
+      "accents": [
+        "lime",
+        "mint"
+      ],
+      "harmony": 0.159,
+      "novelty": 1.0,
+      "evidence": 0.796,
+      "final": 0.1261,
+      "seen_together": 0,
+      "weakest_pair": "condensed milk~mango",
+      "pair_scores": {
+        "condensed milk~mango": 0.018,
+        "condensed milk~lime": 0.237,
+        "condensed milk~mint": 0.007,
+        "mango~lime": 0.363,
+        "mango~mint": 0.15,
+        "lime~mint": 0.176
+      }
+    },
+    {
+      "base": "white chocolate",
+      "fruit": "strawberry",
+      "accents": [
+        "pretzel"
+      ],
+      "harmony": 0.137,
+      "novelty": 1.0,
+      "evidence": 0.906,
+      "final": 0.1239,
+      "seen_together": 0,
+      "weakest_pair": "white chocolate~pretzel",
+      "pair_scores": {
+        "white chocolate~strawberry": 0.033,
+        "white chocolate~pretzel": 0.218,
+        "strawberry~pretzel": 0.159
+      }
+    },
+    {
+      "base": "condensed milk",
+      "fruit": "pineapple",
+      "accents": [
+        "lime",
+        "rum"
+      ],
+      "harmony": 0.123,
+      "novelty": 1.0,
+      "evidence": 0.987,
+      "final": 0.1217,
+      "seen_together": 0,
+      "weakest_pair": "condensed milk~rum",
+      "pair_scores": {
+        "condensed milk~pineapple": 0.015,
+        "condensed milk~lime": 0.237,
+        "condensed milk~rum": -0.018,
+        "pineapple~lime": 0.178,
+        "pineapple~rum": 0.156,
+        "lime~rum": 0.172
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "strawberry",
+      "accents": [
+        "balsamic",
+        "mint"
+      ],
+      "harmony": 0.209,
+      "novelty": 1.0,
+      "evidence": 0.573,
+      "final": 0.1199,
+      "seen_together": 0,
+      "weakest_pair": "mascarpone~balsamic",
+      "pair_scores": {
+        "mascarpone~strawberry": 0.148,
+        "mascarpone~balsamic": 0.271,
+        "mascarpone~mint": 0.138,
+        "strawberry~balsamic": 0.32,
+        "strawberry~mint": 0.153,
+        "balsamic~mint": 0.225
+      }
+    },
+    {
+      "base": "coconut cream",
+      "fruit": "pineapple",
+      "accents": [
+        "coconut"
+      ],
+      "harmony": 0.264,
+      "novelty": 0.006,
+      "evidence": 1.0,
+      "final": 0.1065,
+      "seen_together": 173,
+      "weakest_pair": "coconut cream~pineapple",
+      "pair_scores": {
+        "coconut cream~pineapple": 0.177,
+        "coconut cream~coconut": 0.379,
+        "pineapple~coconut": 0.236
+      }
+    },
+    {
+      "base": "blue cheese",
+      "fruit": "fig",
+      "accents": [
+        "black pepper",
+        "sage"
+      ],
+      "harmony": 0.181,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.1011,
+      "seen_together": 0,
+      "weakest_pair": "blue cheese~black pepper",
+      "pair_scores": {
+        "blue cheese~fig": 0.164,
+        "blue cheese~black pepper": 0.45,
+        "blue cheese~sage": 0.066,
+        "fig~black pepper": 0.263,
+        "fig~sage": 0.012,
+        "black pepper~sage": 0.134
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "peach",
+      "accents": [
+        "balsamic"
+      ],
+      "harmony": 0.171,
+      "novelty": 1.0,
+      "evidence": 0.573,
+      "final": 0.098,
+      "seen_together": 0,
+      "weakest_pair": "mascarpone~balsamic",
+      "pair_scores": {
+        "mascarpone~peach": 0.073,
+        "mascarpone~balsamic": 0.271,
+        "peach~balsamic": 0.169
+      }
+    },
+    {
+      "base": "almond butter",
+      "fruit": "blueberry",
+      "accents": [
+        "maple",
+        "sea salt"
+      ],
+      "harmony": 0.151,
+      "novelty": 1.0,
+      "evidence": 0.628,
+      "final": 0.0951,
+      "seen_together": 0,
+      "weakest_pair": "almond butter~blueberry",
+      "pair_scores": {
+        "almond butter~blueberry": 0.113,
+        "almond butter~maple": 0.226,
+        "almond butter~sea salt": 0.338,
+        "blueberry~maple": 0.001,
+        "blueberry~sea salt": -0.021,
+        "maple~sea salt": 0.252
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "fig",
+      "accents": [
+        "balsamic",
+        "black pepper"
+      ],
+      "harmony": 0.242,
+      "novelty": 1.0,
+      "evidence": 0.389,
+      "final": 0.094,
+      "seen_together": 0,
+      "weakest_pair": "fig~balsamic",
+      "pair_scores": {
+        "mascarpone~fig": 0.114,
+        "mascarpone~balsamic": 0.271,
+        "mascarpone~black pepper": 0.127,
+        "fig~balsamic": 0.227,
+        "fig~black pepper": 0.263,
+        "balsamic~black pepper": 0.448
+      }
+    },
+    {
+      "base": "almond paste",
+      "fruit": "apricot",
+      "accents": [
+        "almond",
+        "coconut"
+      ],
+      "harmony": 0.137,
+      "novelty": 1.0,
+      "evidence": 0.671,
+      "final": 0.0918,
+      "seen_together": 0,
+      "weakest_pair": "almond paste~coconut",
+      "pair_scores": {
+        "almond paste~apricot": 0.242,
+        "almond paste~almond": 0.279,
+        "almond paste~coconut": -0.027,
+        "apricot~almond": 0.179,
+        "apricot~coconut": 0.06,
+        "almond~coconut": 0.088
+      }
+    },
+    {
+      "base": "white chocolate",
+      "fruit": "raspberry",
+      "accents": [
+        "lime",
+        "mint"
+      ],
+      "harmony": 0.108,
+      "novelty": 1.0,
+      "evidence": 0.841,
+      "final": 0.0905,
+      "seen_together": 0,
+      "weakest_pair": "white chocolate~lime",
+      "pair_scores": {
+        "white chocolate~raspberry": 0.134,
+        "white chocolate~lime": -0.011,
+        "white chocolate~mint": 0.14,
+        "raspberry~lime": 0.052,
+        "raspberry~mint": 0.155,
+        "lime~mint": 0.176
+      }
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "season": "fall",
+  "candidates": [
+    {
+      "base": "condensed milk",
+      "fruit": "pineapple",
+      "accents": [
+        "lime",
+        "rum"
+      ],
+      "harmony": 0.123,
+      "novelty": 1.0,
+      "evidence": 0.987,
+      "final": 0.1217,
+      "seen_together": 0,
+      "weakest_pair": "condensed milk~rum",
+      "pair_scores": {
+        "condensed milk~pineapple": 0.015,
+        "condensed milk~lime": 0.237,
+        "condensed milk~rum": -0.018,
+        "pineapple~lime": 0.178,
+        "pineapple~rum": 0.156,
+        "lime~rum": 0.172
+      }
+    },
+    {
+      "base": "pumpkin",
+      "fruit": "cranberry",
+      "accents": [
+        "nutmeg",
+        "sage"
+      ],
+      "harmony": 0.12,
+      "novelty": 1.0,
+      "evidence": 1.0,
+      "final": 0.1202,
+      "seen_together": 0,
+      "weakest_pair": "pumpkin~sage",
+      "pair_scores": {
+        "pumpkin~cranberry": 0.092,
+        "pumpkin~nutmeg": 0.382,
+        "pumpkin~sage": 0.034,
+        "cranberry~nutmeg": 0.083,
+        "cranberry~sage": 0.073,
+        "nutmeg~sage": 0.057
+      }
+    },
+    {
+      "base": "blue cheese",
+      "fruit": "pear",
+      "accents": [
+        "black pepper",
+        "nutmeg"
+      ],
+      "harmony": 0.206,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.1145,
+      "seen_together": 0,
+      "weakest_pair": "blue cheese~black pepper",
+      "pair_scores": {
+        "blue cheese~pear": 0.404,
+        "blue cheese~black pepper": 0.45,
+        "blue cheese~nutmeg": -0.049,
+        "pear~black pepper": 0.196,
+        "pear~nutmeg": 0.11,
+        "black pepper~nutmeg": 0.122
+      }
+    },
+    {
+      "base": "pumpkin",
+      "fruit": "cranberry",
+      "accents": [
+        "ginger",
+        "gingersnap"
+      ],
+      "harmony": 0.215,
+      "novelty": 1.0,
+      "evidence": 0.521,
+      "final": 0.1119,
+      "seen_together": 0,
+      "weakest_pair": "cranberry~gingersnap",
+      "pair_scores": {
+        "pumpkin~cranberry": 0.092,
+        "pumpkin~ginger": 0.44,
+        "pumpkin~gingersnap": 0.37,
+        "cranberry~ginger": 0.078,
+        "cranberry~gingersnap": 0.03,
+        "ginger~gingersnap": 0.279
+      }
+    },
+    {
+      "base": "pumpkin",
+      "fruit": "apple",
+      "accents": [
+        "bourbon",
+        "nutmeg"
+      ],
+      "harmony": 0.132,
+      "novelty": 1.0,
+      "evidence": 0.822,
+      "final": 0.1087,
+      "seen_together": 0,
+      "weakest_pair": "apple~bourbon",
+      "pair_scores": {
+        "pumpkin~apple": -0.038,
+        "pumpkin~bourbon": 0.071,
+        "pumpkin~nutmeg": 0.382,
+        "apple~bourbon": -0.023,
+        "apple~nutmeg": 0.256,
+        "bourbon~nutmeg": 0.146
+      }
+    },
+    {
+      "base": "tahini",
+      "fruit": "pomegranate",
+      "accents": [
+        "sesame"
+      ],
+      "harmony": 0.19,
+      "novelty": 1.0,
+      "evidence": 0.573,
+      "final": 0.1087,
+      "seen_together": 0,
+      "weakest_pair": "pomegranate~sesame",
+      "pair_scores": {
+        "tahini~pomegranate": 0.147,
+        "tahini~sesame": 0.454,
+        "pomegranate~sesame": -0.032
+      }
+    },
+    {
+      "base": "coconut cream",
+      "fruit": "pineapple",
+      "accents": [
+        "macadamia",
+        "rum"
+      ],
+      "harmony": 0.152,
+      "novelty": 1.0,
+      "evidence": 0.707,
+      "final": 0.1079,
+      "seen_together": 0,
+      "weakest_pair": "coconut cream~macadamia",
+      "pair_scores": {
+        "coconut cream~pineapple": 0.177,
+        "coconut cream~macadamia": 0.15,
+        "coconut cream~rum": 0.164,
+        "pineapple~macadamia": 0.156,
+        "pineapple~rum": 0.156,
+        "macadamia~rum": 0.112
+      }
+    },
+    {
+      "base": "almond butter",
+      "fruit": "date",
+      "accents": [
+        "sea salt",
+        "sesame"
+      ],
+      "harmony": 0.189,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.1054,
+      "seen_together": 0,
+      "weakest_pair": "sea salt~sesame",
+      "pair_scores": {
+        "almond butter~date": 0.273,
+        "almond butter~sea salt": 0.338,
+        "almond butter~sesame": 0.058,
+        "date~sea salt": 0.179,
+        "date~sesame": 0.161,
+        "sea salt~sesame": 0.126
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "pear",
+      "accents": [
+        "balsamic",
+        "black pepper"
+      ],
+      "harmony": 0.219,
+      "novelty": 1.0,
+      "evidence": 0.477,
+      "final": 0.1046,
+      "seen_together": 0,
+      "weakest_pair": "pear~balsamic",
+      "pair_scores": {
+        "mascarpone~pear": 0.097,
+        "mascarpone~balsamic": 0.271,
+        "mascarpone~black pepper": 0.127,
+        "pear~balsamic": 0.176,
+        "pear~black pepper": 0.196,
+        "balsamic~black pepper": 0.448
+      }
+    },
+    {
+      "base": "blue cheese",
+      "fruit": "fig",
+      "accents": [
+        "black pepper",
+        "sage"
+      ],
+      "harmony": 0.181,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.1011,
+      "seen_together": 0,
+      "weakest_pair": "blue cheese~black pepper",
+      "pair_scores": {
+        "blue cheese~fig": 0.164,
+        "blue cheese~black pepper": 0.45,
+        "blue cheese~sage": 0.066,
+        "fig~black pepper": 0.263,
+        "fig~sage": 0.012,
+        "black pepper~sage": 0.134
+      }
+    },
+    {
+      "base": "tahini",
+      "fruit": "date",
+      "accents": [
+        "olive oil",
+        "sesame"
+      ],
+      "harmony": 0.208,
+      "novelty": 1.0,
+      "evidence": 0.477,
+      "final": 0.0992,
+      "seen_together": 0,
+      "weakest_pair": "tahini~date",
+      "pair_scores": {
+        "tahini~date": 0.217,
+        "tahini~olive oil": 0.122,
+        "tahini~sesame": 0.454,
+        "date~olive oil": 0.036,
+        "date~sesame": 0.161,
+        "olive oil~sesame": 0.258
+      }
+    },
+    {
+      "base": "ricotta",
+      "fruit": "fig",
+      "accents": [
+        "star anise"
+      ],
+      "harmony": 0.163,
+      "novelty": 1.0,
+      "evidence": 0.573,
+      "final": 0.0936,
+      "seen_together": 0,
+      "weakest_pair": "ricotta~fig",
+      "pair_scores": {
+        "ricotta~fig": 0.157,
+        "ricotta~star anise": 0.068,
+        "fig~star anise": 0.265
+      }
+    }
+  ]
+}

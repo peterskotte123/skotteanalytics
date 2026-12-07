@@ -1,0 +1,326 @@
+[
+  {
+    "id": 11,
+    "name": "Banana Key Lime Pie",
+    "before_bake": "buttered crust, banana slices with sugar that br\u00fbl\u00e9e in the oven",
+    "after_bake": "condensed milk-lime cream, crushed graham crackers",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 7.25,
+    "spread": 1.3,
+    "votes": {
+      "party guest": {
+        "score": 9,
+        "reason": "Pure sweet-tart dessert"
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Good pairing; banana sugar may burn"
+      },
+      "sweet tooth": {
+        "score": 8,
+        "reason": "Very craveable"
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Nice but standard"
+      }
+    }
+  },
+  {
+    "id": 1,
+    "name": "Pi\u00f1a Colada Tres Leches",
+    "before_bake": "butter + brown sugar on the dough, thin pineapple slices that caramelize",
+    "after_bake": "condensed milk whisked with a splash of rum, drizzled over; fresh lime zest",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 6.75,
+    "spread": 0.83,
+    "votes": {
+      "party guest": {
+        "score": 8,
+        "reason": "Sweet, tropical, indulgent"
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Nice but overly sweet"
+      },
+      "sweet tooth": {
+        "score": 7,
+        "reason": "Indulgent comfort"
+      },
+      "foodie": {
+        "score": 6,
+        "reason": "Fun but cloying"
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "Salted Date & Sesame",
+    "before_bake": "almond butter spread, chopped Medjool dates",
+    "after_bake": "toasted sesame seeds, flaky sea salt, light brown-sugar syrup drizzle",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5.75,
+    "spread": 1.64,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Date syrup and salt is good"
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Solid; lacks acidity"
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Feels unusual"
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Great, a bit familiar"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "Balsamic Pear Mascarpone",
+    "before_bake": "thin pear slices with brown sugar",
+    "after_bake": "whipped mascarpone dollops, balsamic reduction, cracked black pepper",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5.75,
+    "spread": 1.92,
+    "votes": {
+      "party guest": {
+        "score": 5,
+        "reason": "Balsamic and pepper pull it from dessert"
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Acid, sweet, fat, pepper all balance"
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Pushed savory"
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Sophisticated and balanced"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "name": "Bourbon Pumpkin Apple",
+    "before_bake": "pumpkin-brown sugar spread, thin apple slices",
+    "after_bake": "bourbon brown-butter glaze, fresh nutmeg",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5.5,
+    "spread": 1.12,
+    "votes": {
+      "party guest": {
+        "score": 6,
+        "reason": "Bourbon helps; a bit muted"
+      },
+      "pastry chef": {
+        "score": 5,
+        "reason": "Pumpkin risks soggy dough; low acid"
+      },
+      "sweet tooth": {
+        "score": 7,
+        "reason": "Cozy fall pie"
+      },
+      "foodie": {
+        "score": 4,
+        "reason": "Predictable"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "name": "Kiwi Lime Cheesecake",
+    "before_bake": "butter + cinnamon-sugar crust only",
+    "after_bake": "lime-sweetened whipped cream cheese, sliced kiwi, crushed graham crackers, lime zest",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5.25,
+    "spread": 1.79,
+    "votes": {
+      "party guest": {
+        "score": 7,
+        "reason": "Fun; lime keeps it bright"
+      },
+      "pastry chef": {
+        "score": 4,
+        "reason": "Mostly no-bake; bake adds nothing"
+      },
+      "sweet tooth": {
+        "score": 7,
+        "reason": "Creamy cheesecake comfort"
+      },
+      "foodie": {
+        "score": 3,
+        "reason": "No wow"
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "Orange Almond Star Anise",
+    "before_bake": "sweetened ricotta, sliced almonds",
+    "after_bake": "Cara Cara orange segments tossed in star anise syrup",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5.25,
+    "spread": 1.79,
+    "votes": {
+      "party guest": {
+        "score": 4,
+        "reason": "Ricotta bland; star anise polarizing"
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Orange acidity works; anise may dominate"
+      },
+      "sweet tooth": {
+        "score": 3,
+        "reason": "Unusual"
+      },
+      "foodie": {
+        "score": 7,
+        "reason": "Fresh, aromatic, distinctive"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Pear & Blue",
+    "before_bake": "thin pear slices, a light crumble of blue cheese, brown sugar, pinch of nutmeg",
+    "after_bake": "cracked black pepper, brown-butter drizzle",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5,
+    "spread": 2.55,
+    "votes": {
+      "party guest": {
+        "score": 3,
+        "reason": "Too savory for me"
+      },
+      "pastry chef": {
+        "score": 7,
+        "reason": "Pear, pepper, brown butter balance; blue may dominate"
+      },
+      "sweet tooth": {
+        "score": 2,
+        "reason": "Savory; I'd skip it"
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Bold and memorable"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "Macadamia Rum Pineapple",
+    "before_bake": "thickened coconut cream, pineapple chunks",
+    "after_bake": "toasted macadamia nuts, rum-butter drizzle",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5,
+    "spread": 0.0,
+    "votes": {
+      "party guest": {
+        "score": 5,
+        "reason": "Pleasant, no caramel hook"
+      },
+      "pastry chef": {
+        "score": 5,
+        "reason": "Coconut cream may split; no salt"
+      },
+      "sweet tooth": {
+        "score": 5,
+        "reason": "Less classic comfort"
+      },
+      "foodie": {
+        "score": 5,
+        "reason": "Safe"
+      }
+    }
+  },
+  {
+    "id": 12,
+    "name": "Miso Orange Tahini",
+    "before_bake": "tahini + white miso + brown sugar spread",
+    "after_bake": "blood orange segments, toasted sesame",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 5,
+    "spread": 3.54,
+    "votes": {
+      "party guest": {
+        "score": 2,
+        "reason": "Miso and tahini read savory"
+      },
+      "pastry chef": {
+        "score": 8,
+        "reason": "Miso adds salt and umami; balanced"
+      },
+      "sweet tooth": {
+        "score": 1,
+        "reason": "Savory"
+      },
+      "foodie": {
+        "score": 9,
+        "reason": "Unexpected and delicious"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "name": "Pumpkin Apple Pie",
+    "before_bake": "pumpkin-brown sugar spread, thin apple slices",
+    "after_bake": "cinnamon sugar",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 4.5,
+    "spread": 2.06,
+    "votes": {
+      "party guest": {
+        "score": 7,
+        "reason": "Simple, familiar, I'd finish it"
+      },
+      "pastry chef": {
+        "score": 3,
+        "reason": "One-note: no fat, salt, contrast"
+      },
+      "sweet tooth": {
+        "score": 6,
+        "reason": "Cozy but plain"
+      },
+      "foodie": {
+        "score": 2,
+        "reason": "Nothing new"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "Tahini Date Olive Oil",
+    "before_bake": "lightly sweetened tahini spread, chopped dates",
+    "after_bake": "good olive oil drizzle, toasted sesame, flaky salt",
+    "pitch": "Generated from recipe pairing data (see out/winter.json).",
+    "avg": 4.25,
+    "spread": 2.86,
+    "votes": {
+      "party guest": {
+        "score": 2,
+        "reason": "Barely sweet; reads savory"
+      },
+      "pastry chef": {
+        "score": 6,
+        "reason": "Leans bitter; olive oil helps"
+      },
+      "sweet tooth": {
+        "score": 1,
+        "reason": "Not for me"
+      },
+      "foodie": {
+        "score": 8,
+        "reason": "Earthy, adventurous"
+      }
+    }
+  }
+]
