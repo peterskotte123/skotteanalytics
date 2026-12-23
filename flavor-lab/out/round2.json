@@ -1,0 +1,377 @@
+{
+ "season": "round2",
+ "candidates": [
+  {
+   "id": 1,
+   "base": "white chocolate",
+   "fruit": "strawberry",
+   "accents": [
+    "pretzel"
+   ],
+   "seasons": [
+    "spring",
+    "summer"
+   ]
+  },
+  {
+   "id": 2,
+   "base": "mascarpone",
+   "fruit": "strawberry",
+   "accents": [
+    "balsamic",
+    "mint"
+   ],
+   "seasons": [
+    "spring",
+    "summer"
+   ]
+  },
+  {
+   "id": 3,
+   "base": "almond butter",
+   "fruit": "blueberry",
+   "accents": [
+    "maple",
+    "sea salt"
+   ],
+   "seasons": [
+    "spring",
+    "summer"
+   ]
+  },
+  {
+   "id": 4,
+   "base": "coconut cream",
+   "fruit": "banana",
+   "accents": [
+    "coconut"
+   ],
+   "seasons": [
+    "spring",
+    "fall"
+   ]
+  },
+  {
+   "id": 5,
+   "base": "coconut cream",
+   "fruit": "grapefruit",
+   "accents": [
+    "lime",
+    "rum"
+   ],
+   "seasons": [
+    "spring"
+   ]
+  },
+  {
+   "id": 6,
+   "base": "condensed milk",
+   "fruit": "kiwi",
+   "accents": [
+    "lime",
+    "mint"
+   ],
+   "seasons": [
+    "spring"
+   ]
+  },
+  {
+   "id": 7,
+   "base": "mascarpone",
+   "fruit": "blueberry",
+   "accents": [
+    "balsamic",
+    "lemon"
+   ],
+   "seasons": [
+    "spring"
+   ]
+  },
+  {
+   "id": 8,
+   "base": "cream cheese",
+   "fruit": "grapefruit",
+   "accents": [
+    "lime",
+    "mint"
+   ],
+   "seasons": [
+    "spring"
+   ]
+  },
+  {
+   "id": 9,
+   "base": "mascarpone",
+   "fruit": "rhubarb",
+   "accents": [
+    "balsamic"
+   ],
+   "seasons": [
+    "spring"
+   ]
+  },
+  {
+   "id": 10,
+   "base": "ricotta",
+   "fruit": "rhubarb",
+   "accents": [
+    "balsamic",
+    "honey"
+   ],
+   "seasons": [
+    "spring"
+   ]
+  },
+  {
+   "id": 11,
+   "base": "coconut cream",
+   "fruit": "mango",
+   "accents": [
+    "macadamia",
+    "rum"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 12,
+   "base": "condensed milk",
+   "fruit": "mango",
+   "accents": [
+    "lime",
+    "mint"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 13,
+   "base": "coconut cream",
+   "fruit": "pineapple",
+   "accents": [
+    "coconut"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 14,
+   "base": "blue cheese",
+   "fruit": "fig",
+   "accents": [
+    "black pepper",
+    "sage"
+   ],
+   "seasons": [
+    "summer",
+    "fall"
+   ]
+  },
+  {
+   "id": 15,
+   "base": "mascarpone",
+   "fruit": "peach",
+   "accents": [
+    "balsamic"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 16,
+   "base": "mascarpone",
+   "fruit": "fig",
+   "accents": [
+    "balsamic",
+    "black pepper"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 17,
+   "base": "almond paste",
+   "fruit": "apricot",
+   "accents": [
+    "almond",
+    "coconut"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 18,
+   "base": "white chocolate",
+   "fruit": "raspberry",
+   "accents": [
+    "lime",
+    "mint"
+   ],
+   "seasons": [
+    "summer",
+    "fall"
+   ]
+  },
+  {
+   "id": 19,
+   "base": "goat cheese",
+   "fruit": "grape",
+   "accents": [
+    "balsamic",
+    "mint"
+   ],
+   "seasons": [
+    "summer",
+    "fall"
+   ]
+  },
+  {
+   "id": 20,
+   "base": "tahini",
+   "fruit": "plum",
+   "accents": [
+    "sesame"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 21,
+   "base": "blue cheese",
+   "fruit": "apricot",
+   "accents": [
+    "balsamic",
+    "black pepper"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 22,
+   "base": "cream cheese",
+   "fruit": "blueberry",
+   "accents": [
+    "graham cracker",
+    "lime"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 23,
+   "base": "coconut cream",
+   "fruit": "passion fruit",
+   "accents": [
+    "coconut",
+    "lime"
+   ],
+   "seasons": [
+    "summer",
+    "fall"
+   ]
+  },
+  {
+   "id": 24,
+   "base": "sweet potato",
+   "fruit": "peach",
+   "accents": [
+    "maple",
+    "nutmeg"
+   ],
+   "seasons": [
+    "summer"
+   ]
+  },
+  {
+   "id": 25,
+   "base": "lemon curd",
+   "fruit": "raspberry",
+   "accents": [
+    "shortbread"
+   ],
+   "seasons": [
+    "summer",
+    "fall"
+   ]
+  },
+  {
+   "id": 26,
+   "base": "pumpkin",
+   "fruit": "cranberry",
+   "accents": [
+    "nutmeg",
+    "sage"
+   ],
+   "seasons": [
+    "fall"
+   ]
+  },
+  {
+   "id": 27,
+   "base": "pumpkin",
+   "fruit": "cranberry",
+   "accents": [
+    "ginger",
+    "gingersnap"
+   ],
+   "seasons": [
+    "fall"
+   ]
+  },
+  {
+   "id": 28,
+   "base": "tahini",
+   "fruit": "pomegranate",
+   "accents": [
+    "sesame"
+   ],
+   "seasons": [
+    "fall"
+   ]
+  },
+  {
+   "id": 29,
+   "base": "ricotta",
+   "fruit": "fig",
+   "accents": [
+    "star anise"
+   ],
+   "seasons": [
+    "fall"
+   ]
+  },
+  {
+   "id": 30,
+   "base": "blue cheese",
+   "fruit": "pomegranate",
+   "accents": [
+    "black pepper",
+    "rosemary"
+   ],
+   "seasons": [
+    "fall"
+   ]
+  },
+  {
+   "id": 31,
+   "base": "sweet potato",
+   "fruit": "apple",
+   "accents": [
+    "nutmeg",
+    "sage"
+   ],
+   "seasons": [
+    "fall"
+   ]
+  }
+ ]
+}

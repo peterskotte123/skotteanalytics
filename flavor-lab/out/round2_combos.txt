@@ -1,0 +1,31 @@
+1. base: white chocolate; fruit: strawberry; accents: pretzel
+2. base: mascarpone; fruit: strawberry; accents: balsamic, mint
+3. base: almond butter; fruit: blueberry; accents: maple, sea salt
+4. base: coconut cream; fruit: banana; accents: coconut
+5. base: coconut cream; fruit: grapefruit; accents: lime, rum
+6. base: condensed milk; fruit: kiwi; accents: lime, mint
+7. base: mascarpone; fruit: blueberry; accents: balsamic, lemon
+8. base: cream cheese; fruit: grapefruit; accents: lime, mint
+9. base: mascarpone; fruit: rhubarb; accents: balsamic
+10. base: ricotta; fruit: rhubarb; accents: balsamic, honey
+11. base: coconut cream; fruit: mango; accents: macadamia, rum
+12. base: condensed milk; fruit: mango; accents: lime, mint
+13. base: coconut cream; fruit: pineapple; accents: coconut
+14. base: blue cheese; fruit: fig; accents: black pepper, sage
+15. base: mascarpone; fruit: peach; accents: balsamic
+16. base: mascarpone; fruit: fig; accents: balsamic, black pepper
+17. base: almond paste; fruit: apricot; accents: almond, coconut
+18. base: white chocolate; fruit: raspberry; accents: lime, mint
+19. base: goat cheese; fruit: grape; accents: balsamic, mint
+20. base: tahini; fruit: plum; accents: sesame
+21. base: blue cheese; fruit: apricot; accents: balsamic, black pepper
+22. base: cream cheese; fruit: blueberry; accents: graham cracker, lime
+23. base: coconut cream; fruit: passion fruit; accents: coconut, lime
+24. base: sweet potato; fruit: peach; accents: maple, nutmeg
+25. base: lemon curd; fruit: raspberry; accents: shortbread
+26. base: pumpkin; fruit: cranberry; accents: nutmeg, sage
+27. base: pumpkin; fruit: cranberry; accents: ginger, gingersnap
+28. base: tahini; fruit: pomegranate; accents: sesame
+29. base: ricotta; fruit: fig; accents: star anise
+30. base: blue cheese; fruit: pomegranate; accents: black pepper, rosemary
+31. base: sweet potato; fruit: apple; accents: nutmeg, sage

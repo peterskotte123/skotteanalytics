@@ -1,0 +1,345 @@
+{
+  "season": "spring",
+  "candidates": [
+    {
+      "base": "white chocolate",
+      "fruit": "strawberry",
+      "accents": [
+        "pretzel"
+      ],
+      "harmony": 0.137,
+      "novelty": 1.0,
+      "evidence": 0.906,
+      "final": 0.1239,
+      "seen_together": 0,
+      "weakest_pair": "white chocolate~pretzel",
+      "pair_scores": {
+        "white chocolate~strawberry": 0.033,
+        "white chocolate~pretzel": 0.218,
+        "strawberry~pretzel": 0.159
+      }
+    },
+    {
+      "base": "condensed milk",
+      "fruit": "pineapple",
+      "accents": [
+        "lime",
+        "rum"
+      ],
+      "harmony": 0.123,
+      "novelty": 1.0,
+      "evidence": 0.987,
+      "final": 0.1217,
+      "seen_together": 0,
+      "weakest_pair": "condensed milk~rum",
+      "pair_scores": {
+        "condensed milk~pineapple": 0.015,
+        "condensed milk~lime": 0.237,
+        "condensed milk~rum": -0.018,
+        "pineapple~lime": 0.178,
+        "pineapple~rum": 0.156,
+        "lime~rum": 0.172
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "strawberry",
+      "accents": [
+        "balsamic",
+        "mint"
+      ],
+      "harmony": 0.209,
+      "novelty": 1.0,
+      "evidence": 0.573,
+      "final": 0.1199,
+      "seen_together": 0,
+      "weakest_pair": "mascarpone~balsamic",
+      "pair_scores": {
+        "mascarpone~strawberry": 0.148,
+        "mascarpone~balsamic": 0.271,
+        "mascarpone~mint": 0.138,
+        "strawberry~balsamic": 0.32,
+        "strawberry~mint": 0.153,
+        "balsamic~mint": 0.225
+      }
+    },
+    {
+      "base": "cream cheese",
+      "fruit": "kiwi",
+      "accents": [
+        "graham cracker",
+        "lime"
+      ],
+      "harmony": 0.166,
+      "novelty": 1.0,
+      "evidence": 0.671,
+      "final": 0.1112,
+      "seen_together": 0,
+      "weakest_pair": "kiwi~graham cracker",
+      "pair_scores": {
+        "cream cheese~kiwi": 0.084,
+        "cream cheese~graham cracker": 0.337,
+        "cream cheese~lime": 0.085,
+        "kiwi~graham cracker": 0.021,
+        "kiwi~lime": 0.272,
+        "graham cracker~lime": 0.195
+      }
+    },
+    {
+      "base": "coconut cream",
+      "fruit": "pineapple",
+      "accents": [
+        "macadamia",
+        "rum"
+      ],
+      "harmony": 0.152,
+      "novelty": 1.0,
+      "evidence": 0.707,
+      "final": 0.1079,
+      "seen_together": 0,
+      "weakest_pair": "coconut cream~macadamia",
+      "pair_scores": {
+        "coconut cream~pineapple": 0.177,
+        "coconut cream~macadamia": 0.15,
+        "coconut cream~rum": 0.164,
+        "pineapple~macadamia": 0.156,
+        "pineapple~rum": 0.156,
+        "macadamia~rum": 0.112
+      }
+    },
+    {
+      "base": "almond butter",
+      "fruit": "blueberry",
+      "accents": [
+        "maple",
+        "sea salt"
+      ],
+      "harmony": 0.151,
+      "novelty": 1.0,
+      "evidence": 0.628,
+      "final": 0.0951,
+      "seen_together": 0,
+      "weakest_pair": "almond butter~blueberry",
+      "pair_scores": {
+        "almond butter~blueberry": 0.113,
+        "almond butter~maple": 0.226,
+        "almond butter~sea salt": 0.338,
+        "blueberry~maple": 0.001,
+        "blueberry~sea salt": -0.021,
+        "maple~sea salt": 0.252
+      }
+    },
+    {
+      "base": "ricotta",
+      "fruit": "orange",
+      "accents": [
+        "almond",
+        "star anise"
+      ],
+      "harmony": 0.091,
+      "novelty": 1.0,
+      "evidence": 0.913,
+      "final": 0.0832,
+      "seen_together": 0,
+      "weakest_pair": "orange~star anise",
+      "pair_scores": {
+        "ricotta~orange": 0.156,
+        "ricotta~almond": 0.079,
+        "ricotta~star anise": 0.068,
+        "orange~almond": 0.063,
+        "orange~star anise": 0.095,
+        "almond~star anise": 0.086
+      }
+    },
+    {
+      "base": "condensed milk",
+      "fruit": "banana",
+      "accents": [
+        "graham cracker",
+        "lime"
+      ],
+      "harmony": 0.115,
+      "novelty": 0.5,
+      "evidence": 1.0,
+      "final": 0.0808,
+      "seen_together": 1,
+      "weakest_pair": "banana~lime",
+      "pair_scores": {
+        "condensed milk~banana": -0.045,
+        "condensed milk~graham cracker": 0.297,
+        "condensed milk~lime": 0.237,
+        "banana~graham cracker": -0.001,
+        "banana~lime": 0.01,
+        "graham cracker~lime": 0.195
+      }
+    },
+    {
+      "base": "tahini",
+      "fruit": "orange",
+      "accents": [
+        "miso",
+        "sesame"
+      ],
+      "harmony": 0.161,
+      "novelty": 1.0,
+      "evidence": 0.5,
+      "final": 0.0806,
+      "seen_together": 0,
+      "weakest_pair": "tahini~orange",
+      "pair_scores": {
+        "tahini~orange": 0.063,
+        "tahini~miso": 0.254,
+        "tahini~sesame": 0.454,
+        "orange~miso": -0.039,
+        "orange~sesame": -0.02,
+        "miso~sesame": 0.255
+      }
+    },
+    {
+      "base": "coconut cream",
+      "fruit": "banana",
+      "accents": [
+        "coconut"
+      ],
+      "harmony": 0.18,
+      "novelty": 0.009,
+      "evidence": 1.0,
+      "final": 0.0728,
+      "seen_together": 113,
+      "weakest_pair": "coconut cream~banana",
+      "pair_scores": {
+        "coconut cream~banana": 0.112,
+        "coconut cream~coconut": 0.379,
+        "banana~coconut": 0.048
+      }
+    },
+    {
+      "base": "coconut cream",
+      "fruit": "grapefruit",
+      "accents": [
+        "lime",
+        "rum"
+      ],
+      "harmony": 0.139,
+      "novelty": 1.0,
+      "evidence": 0.521,
+      "final": 0.0722,
+      "seen_together": 0,
+      "weakest_pair": "coconut cream~grapefruit",
+      "pair_scores": {
+        "coconut cream~grapefruit": 0.005,
+        "coconut cream~lime": 0.188,
+        "coconut cream~rum": 0.164,
+        "grapefruit~lime": 0.191,
+        "grapefruit~rum": 0.112,
+        "lime~rum": 0.172
+      }
+    },
+    {
+      "base": "condensed milk",
+      "fruit": "kiwi",
+      "accents": [
+        "lime",
+        "mint"
+      ],
+      "harmony": 0.134,
+      "novelty": 1.0,
+      "evidence": 0.54,
+      "final": 0.072,
+      "seen_together": 0,
+      "weakest_pair": "condensed milk~kiwi",
+      "pair_scores": {
+        "condensed milk~kiwi": -0.036,
+        "condensed milk~lime": 0.237,
+        "condensed milk~mint": 0.007,
+        "kiwi~lime": 0.272,
+        "kiwi~mint": 0.145,
+        "lime~mint": 0.176
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "blueberry",
+      "accents": [
+        "balsamic",
+        "lemon"
+      ],
+      "harmony": 0.126,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.0703,
+      "seen_together": 0,
+      "weakest_pair": "blueberry~balsamic",
+      "pair_scores": {
+        "mascarpone~blueberry": 0.093,
+        "mascarpone~balsamic": 0.271,
+        "mascarpone~lemon": 0.052,
+        "blueberry~balsamic": 0.108,
+        "blueberry~lemon": 0.215,
+        "balsamic~lemon": 0.018
+      }
+    },
+    {
+      "base": "cream cheese",
+      "fruit": "grapefruit",
+      "accents": [
+        "lime",
+        "mint"
+      ],
+      "harmony": 0.11,
+      "novelty": 1.0,
+      "evidence": 0.557,
+      "final": 0.0614,
+      "seen_together": 0,
+      "weakest_pair": "grapefruit~lime",
+      "pair_scores": {
+        "cream cheese~grapefruit": -0.013,
+        "cream cheese~lime": 0.085,
+        "cream cheese~mint": 0.002,
+        "grapefruit~lime": 0.191,
+        "grapefruit~mint": 0.22,
+        "lime~mint": 0.176
+      }
+    },
+    {
+      "base": "mascarpone",
+      "fruit": "rhubarb",
+      "accents": [
+        "balsamic"
+      ],
+      "harmony": 0.084,
+      "novelty": 1.0,
+      "evidence": 0.452,
+      "final": 0.0378,
+      "seen_together": 0,
+      "weakest_pair": "mascarpone~rhubarb",
+      "pair_scores": {
+        "mascarpone~rhubarb": 0.018,
+        "mascarpone~balsamic": 0.271,
+        "rhubarb~balsamic": -0.038
+      }
+    },
+    {
+      "base": "ricotta",
+      "fruit": "rhubarb",
+      "accents": [
+        "balsamic",
+        "honey"
+      ],
+      "harmony": 0.074,
+      "novelty": 1.0,
+      "evidence": 0.423,
+      "final": 0.0313,
+      "seen_together": 0,
+      "weakest_pair": "ricotta~balsamic",
+      "pair_scores": {
+        "ricotta~rhubarb": 0.032,
+        "ricotta~balsamic": 0.17,
+        "ricotta~honey": 0.124,
+        "rhubarb~balsamic": -0.038,
+        "rhubarb~honey": -0.006,
+        "balsamic~honey": 0.163
+      }
+    }
+  ]
+}
